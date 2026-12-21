@@ -80,6 +80,14 @@
   .nota{font-size:0.92rem; color:#605e5b; max-width:52ch; flex:1; min-width:220px;}
   footer{background:#0f2c26; color:rgba(255,255,255,0.7); text-align:center; padding:24px; font-size:0.85rem; margin-top:40px;}
   footer a{color:rgba(255,255,255,0.9);}
+  .date-row.proximamente{border-style:dashed; background:#fff;}
+  .date-row.proximamente .date-badge{background:var(--turq-2) !important; background-image:none !important;}
+  .date-row.proximamente .date-badge strong,.date-row.proximamente .date-badge span{color:var(--verde);}
+  .espera{background:#fff; border:1px solid var(--linea); border-radius:20px; padding:32px 30px; margin:8px 0 44px; scroll-margin-top:20px;}
+  .espera h3{font-family:'Cormorant Garamond',serif; color:var(--verde); font-size:1.5rem; font-weight:600; margin:0 0 8px;}
+  .espera p{font-size:0.94rem; color:#4a4948; margin:0 0 16px;}
+  .espera .legal{font-size:0.78rem; color:#8a8a87; margin-top:12px;}
+  .espera a{color:var(--verde);}
 </style>
 </head>
 <body>
@@ -95,29 +103,45 @@
     <div class="mes-title">Próximas fechas</div>
     <div class="dates-list">
 
-      <div class="date-row">
-        <div class="date-badge"><strong>28</strong><span>NOVIEMBRE</span></div>
+      <div class="date-row proximamente">
+        <div class="date-badge"><strong>2027</strong><span>PRÓXIMAMENTE</span></div>
         <div class="date-info">
           <span class="modalidad">PRESENCIAL</span>
-          <strong>Taller de Constelaciones Familiares · Burjassot (Valencia)</strong>
-          <span>Sábado · De 10:00 a 14:00 h</span>
-          <span class="linea2">Sala 101A, Edificio Algon, Avenida Enric Valor nº 3, Burjassot · cerca de metro Empalme</span>
+          <strong>Nuevos talleres de Constelaciones Familiares · Burjassot (Valencia)</strong>
+          <span>Estoy preparando las fechas de 2027. Apúntate a la lista de espera y te avisaré en cuanto se abran las plazas.</span>
         </div>
-        <a class="btn" href="https://constelaciones.anaballestergarcia.com/reserva-taller.html" target="_blank" rel="noopener">Reservar plaza</a>
-      </div>
-
-      <div class="date-row">
-        <div class="date-badge"><strong>17</strong><span>DICIEMBRE</span></div>
-        <div class="date-info">
-          <span class="modalidad">PRESENCIAL</span>
-          <strong>Taller de Constelaciones Familiares · Burjassot (Valencia)</strong>
-          <span>Jueves · De 17:00 a 21:00 h</span>
-          <span class="linea2">Sala 101A, Edificio Algon, Avenida Enric Valor nº 3, Burjassot · cerca de metro Empalme</span>
-        </div>
-        <a class="btn" href="https://constelaciones.anaballestergarcia.com/reserva-taller.html" target="_blank" rel="noopener">Reservar plaza</a>
+        <a class="btn btn-outline" href="#lista-espera">Avísame</a>
       </div>
 
     </div>
+  </div>
+
+  <div class="espera" id="lista-espera">
+    <h3>Lista de espera</h3>
+    <p>¿Quieres participar en el próximo taller o prefieres una sesión individual? Déjame tus datos y te escribiré en cuanto haya nuevas fechas.</p>
+    <div style="min-height:837px;">
+      <iframe
+        src="https://crmapi.membersfy.com/widget/form/NpngNF84WlzWMzuFz8HD"
+        style="width:100%;height:100%;min-height:837px;border:none;border-radius:8px"
+        id="inline-NpngNF84WlzWMzuFz8HD"
+        data-layout="{'id':'INLINE'}"
+        data-trigger-type="alwaysShow"
+        data-trigger-value=""
+        data-activation-type="alwaysActivated"
+        data-activation-value=""
+        data-deactivation-type="neverDeactivate"
+        data-deactivation-value=""
+        data-form-name="Información Pagina CONSTELACIONES "
+        data-height="837"
+        data-layout-iframe-id="inline-NpngNF84WlzWMzuFz8HD"
+        data-form-id="NpngNF84WlzWMzuFz8HD"
+        data-cookie-consent="true"
+        data-cookie-consent-provider="auto"
+        title="Información Pagina CONSTELACIONES ">
+      </iframe>
+      <script src="https://crmapi.membersfy.com/js/form_embed.js"></script>
+    </div>
+    <p class="legal">Ana Ballester García es la responsable de tus datos; Membersfy los trata como encargada del tratamiento. Más información en la <a href="legal/privacidad.html" style="text-decoration:underline;">política de privacidad</a>.</p>
   </div>
 
   <div class="lead-magnet">
@@ -141,6 +165,28 @@
   <div class="mes-block">
     <div class="mes-title">Talleres ya realizados</div>
     <div class="dates-list">
+
+      <div class="date-row pasado">
+        <div class="date-badge"><strong>17</strong><span>DICIEMBRE</span></div>
+        <div class="date-info">
+          <span class="modalidad">PRESENCIAL</span>
+          <strong>Taller de Constelaciones Familiares · Burjassot (Valencia)</strong>
+          <span>Jueves · De 17:00 a 21:00 h</span>
+          <span class="linea2">Sala 101A, Edificio Algon, Avenida Enric Valor nº 3, Burjassot · cerca de metro Empalme</span>
+        </div>
+        <span class="estado-pasado">Ya realizado</span>
+      </div>
+
+      <div class="date-row pasado">
+        <div class="date-badge"><strong>28</strong><span>NOVIEMBRE</span></div>
+        <div class="date-info">
+          <span class="modalidad">PRESENCIAL</span>
+          <strong>Taller de Constelaciones Familiares · Burjassot (Valencia)</strong>
+          <span>Sábado · De 10:00 a 14:00 h</span>
+          <span class="linea2">Sala 101A, Edificio Algon, Avenida Enric Valor nº 3, Burjassot · cerca de metro Empalme</span>
+        </div>
+        <span class="estado-pasado">Ya realizado</span>
+      </div>
 
       <div class="date-row pasado">
         <div class="date-badge"><strong>17</strong><span>OCTUBRE</span></div>
